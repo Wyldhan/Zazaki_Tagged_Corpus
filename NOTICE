@@ -1,0 +1,15 @@
+Third-party resources used in preparing this corpus:
+
+1) Zazaki_Corpus
+   Repository: https://github.com/Wyldhan/Zazaki_Corpus
+   Author: Wyldhan
+
+2) Kurdish-Pos-Tagger
+   Repository: https://github.com/Wyldhan/Kurdish-Pos-Tagger
+   Author: Wyldhan
+
+3) KurdishHunspell
+   Repository: https://github.com/sinaahmadi/KurdishHunspell
+   Author: Sina Ahmadi
+
+Please review and respect each upstream project's own license terms.

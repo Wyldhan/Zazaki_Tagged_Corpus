@@ -1,0 +1,11 @@
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Python cache (if scripts are added later)
+__pycache__/
+*.pyc
